@@ -12,7 +12,7 @@ Dieses Projekt dient als **Abschlussarbeit im 2. Semester des Moduls "Softwareen
 * **Objektorientierte Programmierung (OOP):** Konsequente Anwendung von Klassen und Objekten zur Modellierung der Problemdomäne (Übungen, Sätze, Trainingseinheiten).
 * **Mobile Anwendungsentwicklung mit .NET MAUI:** Erlernen der Grundlagen der plattformübergreifenden mobilen App-Entwicklung unter Verwendung von Microsofts .NET MAUI Framework und XAML für die Benutzeroberfläche.
 * **Datenpersistenz:** Implementierung einer lokalen Datenbanklösung (SQLite) zur dauerhaften Speicherung der Nutzerdaten.
-* **Versionsmanagement:** Professionelle Anwendung von Git und GitHub für die gemeinsame Code-Entwicklung und -Verwaltung, inklusive der Nutzung von Issues und Pull Requests. (ab Bearbeitung natürlich auch Branches)
+* **Versionsmanagement:** Professionelle Anwendung von Git und GitHub für die gemeinsame Code-Entwicklung und -Verwaltung, inklusive der Nutzung von Issues, Pull Requests sowie natürlich auch Branches.
 
 ## 3. Abgrenzung und nicht enthaltene Funktionen
 
