@@ -18,11 +18,10 @@ Dieses Projekt dient als **Abschlussarbeit im 2. Semester des Moduls "Softwareen
 
 Um den Rahmen des Semesterprojekts und den engen Zeitplan einzuhalten, werden folgende Funktionen **nicht** Teil der ersten Version sein:
 
-* **Komplexe Benutzerprofile oder Authentifizierung.**
+* **Benutzerprofile oder Authentifizierung.**
 * **Cloud-Synchronisierung oder Mehrbenutzerfähigkeit.**
 * **Detaillierte Trainingspläne oder Routinen.**
-* **Komplexe Diagramme oder Analysen des Fortschritts** (eine einfache listenbasierte Historie ist geplant).
-* **Integration mit Wearables oder externen Geräten.**
+* **Komplexe Diagramme oder Analysen des Fortschritts**
 * **Fortgeschrittene Gamification-Elemente.**
 
 Der Fokus liegt auf einer stabilen und funktionalen Umsetzung der Kernfeatures zur Trainingserfassung und -historie.
