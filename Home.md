@@ -1,1 +1,1 @@
-Welcome to the Softwareentwicklungsprojekt-SoSe2025 wiki!
+Hier finden Sie unsere Zielstellung und Erwartungshaltung an unser Projekt sowie die abschließende Code-Analyse
